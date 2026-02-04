@@ -1,0 +1,38 @@
+[
+{
+  "directory": "C:/Users/khero/OneDrive/Documents/PokemonSorter/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/PokemonSorter.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PokemonSorter.dir\\src\\PokemonFight.cpp.obj -c C:\\Users\\khero\\OneDrive\\Documents\\PokemonSorter\\src\\PokemonFight.cpp",
+  "file": "C:/Users/khero/OneDrive/Documents/PokemonSorter/src/PokemonFight.cpp",
+  "output": "CMakeFiles/PokemonSorter.dir/src/PokemonFight.cpp.obj"
+},
+{
+  "directory": "C:/Users/khero/OneDrive/Documents/PokemonSorter/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/PokemonSorter.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PokemonSorter.dir\\src\\fight.cpp.obj -c C:\\Users\\khero\\OneDrive\\Documents\\PokemonSorter\\src\\fight.cpp",
+  "file": "C:/Users/khero/OneDrive/Documents/PokemonSorter/src/fight.cpp",
+  "output": "CMakeFiles/PokemonSorter.dir/src/fight.cpp.obj"
+},
+{
+  "directory": "C:/Users/khero/OneDrive/Documents/PokemonSorter/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/PokemonSorter.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PokemonSorter.dir\\src\\moveLoader.cpp.obj -c C:\\Users\\khero\\OneDrive\\Documents\\PokemonSorter\\src\\moveLoader.cpp",
+  "file": "C:/Users/khero/OneDrive/Documents/PokemonSorter/src/moveLoader.cpp",
+  "output": "CMakeFiles/PokemonSorter.dir/src/moveLoader.cpp.obj"
+},
+{
+  "directory": "C:/Users/khero/OneDrive/Documents/PokemonSorter/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/PokemonSorter.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PokemonSorter.dir\\src\\pokemon.cpp.obj -c C:\\Users\\khero\\OneDrive\\Documents\\PokemonSorter\\src\\pokemon.cpp",
+  "file": "C:/Users/khero/OneDrive/Documents/PokemonSorter/src/pokemon.cpp",
+  "output": "CMakeFiles/PokemonSorter.dir/src/pokemon.cpp.obj"
+},
+{
+  "directory": "C:/Users/khero/OneDrive/Documents/PokemonSorter/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/PokemonSorter.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PokemonSorter.dir\\src\\typeLogic.cpp.obj -c C:\\Users\\khero\\OneDrive\\Documents\\PokemonSorter\\src\\typeLogic.cpp",
+  "file": "C:/Users/khero/OneDrive/Documents/PokemonSorter/src/typeLogic.cpp",
+  "output": "CMakeFiles/PokemonSorter.dir/src/typeLogic.cpp.obj"
+},
+{
+  "directory": "C:/Users/khero/OneDrive/Documents/PokemonSorter/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/PokemonSorter.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\PokemonSorter.dir\\src\\utils.cpp.obj -c C:\\Users\\khero\\OneDrive\\Documents\\PokemonSorter\\src\\utils.cpp",
+  "file": "C:/Users/khero/OneDrive/Documents/PokemonSorter/src/utils.cpp",
+  "output": "CMakeFiles/PokemonSorter.dir/src/utils.cpp.obj"
+}
+]

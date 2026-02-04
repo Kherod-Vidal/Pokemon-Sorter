@@ -1,0 +1,3 @@
+C:/Users/khero/OneDrive/Documents/PokemonSorter/build/CMakeFiles/PokemonSorter.dir
+C:/Users/khero/OneDrive/Documents/PokemonSorter/build/CMakeFiles/edit_cache.dir
+C:/Users/khero/OneDrive/Documents/PokemonSorter/build/CMakeFiles/rebuild_cache.dir
